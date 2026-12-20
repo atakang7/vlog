@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>vlog</title>
+    <link>index.html</link>
+    <description>A video blog about shipping software: deploys, logs, buildpacks, and the quiet craft of keeping things running.</description>
+    <language>en</language>
+    <item>
+      <title>EP 01 — Hello, deploy lane</title>
+      <link>hello-deploy-lane.html</link>
+      <guid isPermaLink="false">vlog-ep-01</guid>
+      <pubDate>Thu, 12 Mar 2026 00:00:00 GMT</pubDate>
+      <description>Why this vlog exists, what a deploy lane is, and the one habit that made shipping less scary.</description>
+    </item>
+    <item>
+      <title>EP 02 — Zero-downtime deploys, explained</title>
+      <link>zero-downtime-deploys-explained.html</link>
+      <guid isPermaLink="false">vlog-ep-02</guid>
+      <pubDate>Thu, 26 Feb 2026 00:00:00 GMT</pubDate>
+      <description>Health checks, draining, and the two-phase switch that keeps users from ever seeing a 502.</description>
+    </item>
+    <item>
+      <title>EP 03 — Reading logs without crying</title>
+      <link>reading-logs-without-crying.html</link>
+      <guid isPermaLink="false">vlog-ep-03</guid>
+      <pubDate>Thu, 12 Feb 2026 00:00:00 GMT</pubDate>
+      <description>Structured logs, request IDs, and a 90-second routine for finding the one line that matters.</description>
+    </item>
+    <item>
+      <title>EP 04 — What a buildpack actually does</title>
+      <link>what-a-buildpack-actually-does.html</link>
+      <guid isPermaLink="false">vlog-ep-04</guid>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 GMT</pubDate>
+      <description>Detect, compile, release — the three verbs behind every 'just push to deploy' platform.</description>
+    </item>
+    <item>
+      <title>EP 05 — The 3am pager story</title>
+      <link>the-3am-pager-story.html</link>
+      <guid isPermaLink="false">vlog-ep-05</guid>
+      <pubDate>Thu, 15 Jan 2026 00:00:00 GMT</pubDate>
+      <description>A retry storm, a missing timeout, and the incident review that changed how we ship.</description>
+    </item>
+    <item>
+      <title>EP 06 — Static sites, dynamic problems</title>
+      <link>static-sites-dynamic-problems.html</link>
+      <guid isPermaLink="false">vlog-ep-06</guid>
+      <pubDate>Thu, 18 Dec 2025 00:00:00 GMT</pubDate>
+      <description>Cache headers, content hashing, and why your 'static' site still needs a deploy strategy.</description>
+    </item>
+    <item>
+      <title>EP 07 — Edge functions in plain English</title>
+      <link>edge-functions-in-plain-english.html</link>
+      <guid isPermaLink="false">vlog-ep-07</guid>
+      <pubDate>Thu, 04 Dec 2025 00:00:00 GMT</pubDate>
+      <description>What runs where, what's shared, and when the edge is the wrong place for your code.</description>
+    </item>
+    <item>
+      <title>EP 08 — One year of shipping weekly</title>
+      <link>one-year-of-shipping-weekly.html</link>
+      <guid isPermaLink="false">vlog-ep-08</guid>
+      <pubDate>Thu, 20 Nov 2025 00:00:00 GMT</pubDate>
+      <description>What eight releases a quarter taught me about scope, reviews, and saying no.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EP 03 — Reading logs without crying · vlog</title>
+  <meta name="description" content="Structured logs, request IDs, and a 90-second routine for finding the one line that matters.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:site_name" content="vlog">
+  <meta property="og:title" content="EP 03 — Reading logs without crying · vlog">
+  <meta property="og:description" content="Structured logs, request IDs, and a 90-second routine for finding the one line that matters.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/thumb-ep-03.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="vlog" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="canonical" href="reading-logs-without-crying.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Reading logs without crying","description":"Structured logs, request IDs, and a 90-second routine for finding the one line that matters.","thumbnailUrl":["assets/thumb-ep-03.jpg"],"uploadDate":"2026-02-12T00:00:00.000Z","duration":"PT9M41S"}</script>
+</head>
+<body class="page-episode">
+<a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="vlog home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="brand-name">vlog</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Episodes</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+
+<article class="post">
+  <header class="post-head">
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Episodes</a><span aria-hidden="true">/</span><span>EP 03</span>
+      </nav>
+      <p class="kicker">EP 03 · Feb 12, 2026</p>
+      <h1>Reading logs without crying</h1>
+      <p class="post-dek">Structured logs, request IDs, and a 90-second routine for finding the one line that matters.</p>
+      <div class="post-meta">
+        <span class="meta-author">
+          <span class="avatar" aria-hidden="true">A</span>
+          Atakan
+        </span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>09:41</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>2.2k views</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span class="meta-tags"><a class="tag-link" href="index.html?tag=observability"><span class="tag">observability</span></a><a class="tag-link" href="index.html?tag=logs"><span class="tag">logs</span></a></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap narrow">
+    <figure class="player-figure">
+      <div class="player player-placeholder" data-player>
+        <img src="assets/thumb-ep-03.jpg" alt="Episode 03 thumbnail: Reading logs without crying" width="1280" height="720">
+        <div class="player-overlay">
+          <span class="pill-soon">Full video coming soon</span>
+          <p>This episode is written up in full below. The video is still being cut.</p>
+        </div>
+      </div>
+      <figcaption class="player-caption">EP 03 — Reading logs without crying <span>(09:41)</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap narrow post-layout">
+    <div class="post-body">
+      <p>Logs are a search problem, not a reading problem. If you are scrolling, you have already lost. This episode is about turning a wall of text into three queries that answer three questions: what failed, for whom, and since when.</p>
+      <h2>Start with the request ID</h2>
+      <p>Every line your service writes should carry a request ID. When a user reports a problem, their request ID is the only thing you need. Paste it into the log search and you have the whole story in one screen.</p>
+      <pre class="code"><code data-lang="sh">grep -F 'req=8f3a2c' app.log | jq -c '{ts, level, msg, ms}'</code></pre>
+      <p>If your logs don't have request IDs yet, that is the single highest-value change you can make this week. It is usually a middleware and a header.</p>
+      <blockquote>The log line you need already exists. You just can't find it.</blockquote>
+      <p>Then: alert on symptoms, not on log lines. A page should say 'checkout is failing for 5% of users', not 'ERROR count &gt; 10'.</p>
+    </div>
+
+    <aside class="post-aside" aria-label="Episode details">
+      <dl class="facts">
+        <div><dt>Episode</dt><dd>03 of 8</dd></div>
+        <div><dt>Published</dt><dd><time datetime="2026-02-12T00:00:00.000Z">Feb 12, 2026</time></dd></div>
+        <div><dt>Runtime</dt><dd>09:41</dd></div>
+        <div><dt>Views</dt><dd>2.2k</dd></div>
+        <div><dt>Tags</dt><dd><span class="tag">observability</span><span class="tag">logs</span></dd></div>
+      </dl>
+      
+    </aside>
+  </div>
+
+  <nav class="post-pager" aria-label="Episode navigation">
+    <div class="wrap narrow pager-row">
+      <a class="pager-link prev" href="zero-downtime-deploys-explained.html"><span class="pager-label">← Previous episode</span><span class="pager-title">EP 02 · Zero-downtime deploys, explained</span></a>
+      <a class="pager-link next" href="what-a-buildpack-actually-does.html"><span class="pager-label">Next episode →</span><span class="pager-title">EP 04 · What a buildpack actually does</span></a>
+    </div>
+  </nav>
+</article>
+
+
+</main>
+<footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span>vlog — Video notes from the deploy lane</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/atakang7">GitHub</a>
+        <a href="feed.xml">RSS</a>
+      </div>
+      <div class="footer-copy">© 2026 Atakan. Built as a static site.</div>
+    </div>
+  </footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

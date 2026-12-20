@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EP 04 — What a buildpack actually does · vlog</title>
+  <meta name="description" content="Detect, compile, release — the three verbs behind every 'just push to deploy' platform.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:site_name" content="vlog">
+  <meta property="og:title" content="EP 04 — What a buildpack actually does · vlog">
+  <meta property="og:description" content="Detect, compile, release — the three verbs behind every 'just push to deploy' platform.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/thumb-ep-04.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="vlog" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="canonical" href="what-a-buildpack-actually-does.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"What a buildpack actually does","description":"Detect, compile, release — the three verbs behind every 'just push to deploy' platform.","thumbnailUrl":["assets/thumb-ep-04.jpg"],"uploadDate":"2026-01-29T00:00:00.000Z","duration":"PT15M23S"}</script>
+</head>
+<body class="page-episode">
+<a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="vlog home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="brand-name">vlog</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Episodes</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+
+<article class="post">
+  <header class="post-head">
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Episodes</a><span aria-hidden="true">/</span><span>EP 04</span>
+      </nav>
+      <p class="kicker">EP 04 · Jan 29, 2026</p>
+      <h1>What a buildpack actually does</h1>
+      <p class="post-dek">Detect, compile, release — the three verbs behind every 'just push to deploy' platform.</p>
+      <div class="post-meta">
+        <span class="meta-author">
+          <span class="avatar" aria-hidden="true">A</span>
+          Atakan
+        </span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>15:23</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>4.8k views</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span class="meta-tags"><a class="tag-link" href="index.html?tag=build"><span class="tag">build</span></a><a class="tag-link" href="index.html?tag=platform"><span class="tag">platform</span></a></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap narrow">
+    <figure class="player-figure">
+      <div class="player player-placeholder" data-player>
+        <img src="assets/thumb-ep-04.jpg" alt="Episode 04 thumbnail: What a buildpack actually does" width="1280" height="720">
+        <div class="player-overlay">
+          <span class="pill-soon">Full video coming soon</span>
+          <p>This episode is written up in full below. The video is still being cut.</p>
+        </div>
+      </div>
+      <figcaption class="player-caption">EP 04 — What a buildpack actually does <span>(15:23)</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap narrow post-layout">
+    <div class="post-body">
+      <p>A buildpack is three small programs with a strict contract. Once you see the contract, the magic goes away and the platform becomes something you can debug.</p>
+      <h2>The three verbs</h2>
+      <ul><li>detect — exit 0 if this buildpack applies to the app, non-zero if not.</li><li>compile — install dependencies into a layer directory and write a profile.</li><li>release — print the process types and environment the runtime will use.</li></ul>
+      <p>We walk through a minimal Node buildpack, line by line, then run it against a hello-world app. The whole thing is under forty lines of shell.</p>
+      <pre class="code"><code data-lang="sh">#!/usr/bin/env bash
+# bin/compile
+mkdir -p &quot;$1/node_modules&quot;
+npm ci --omit=dev --prefix &quot;$1&quot;</code></pre>
+      <aside class="note"><strong>Layers are the point</strong><p>Putting node_modules in its own layer means a source-only change reuses the cached dependency layer and the build skips npm entirely.</p></aside>
+    </div>
+
+    <aside class="post-aside" aria-label="Episode details">
+      <dl class="facts">
+        <div><dt>Episode</dt><dd>04 of 8</dd></div>
+        <div><dt>Published</dt><dd><time datetime="2026-01-29T00:00:00.000Z">Jan 29, 2026</time></dd></div>
+        <div><dt>Runtime</dt><dd>15:23</dd></div>
+        <div><dt>Views</dt><dd>4.8k</dd></div>
+        <div><dt>Tags</dt><dd><span class="tag">build</span><span class="tag">platform</span></dd></div>
+      </dl>
+      
+    </aside>
+  </div>
+
+  <nav class="post-pager" aria-label="Episode navigation">
+    <div class="wrap narrow pager-row">
+      <a class="pager-link prev" href="reading-logs-without-crying.html"><span class="pager-label">← Previous episode</span><span class="pager-title">EP 03 · Reading logs without crying</span></a>
+      <a class="pager-link next" href="the-3am-pager-story.html"><span class="pager-label">Next episode →</span><span class="pager-title">EP 05 · The 3am pager story</span></a>
+    </div>
+  </nav>
+</article>
+
+
+</main>
+<footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span>vlog — Video notes from the deploy lane</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/atakang7">GitHub</a>
+        <a href="feed.xml">RSS</a>
+      </div>
+      <div class="footer-copy">© 2026 Atakan. Built as a static site.</div>
+    </div>
+  </footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

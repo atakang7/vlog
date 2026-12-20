@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EP 02 — Zero-downtime deploys, explained · vlog</title>
+  <meta name="description" content="Health checks, draining, and the two-phase switch that keeps users from ever seeing a 502.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:site_name" content="vlog">
+  <meta property="og:title" content="EP 02 — Zero-downtime deploys, explained · vlog">
+  <meta property="og:description" content="Health checks, draining, and the two-phase switch that keeps users from ever seeing a 502.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/thumb-ep-02.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="vlog" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="canonical" href="zero-downtime-deploys-explained.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Zero-downtime deploys, explained","description":"Health checks, draining, and the two-phase switch that keeps users from ever seeing a 502.","thumbnailUrl":["assets/thumb-ep-02.jpg"],"uploadDate":"2026-02-26T00:00:00.000Z","duration":"PT12M08S"}</script>
+</head>
+<body class="page-episode">
+<a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="vlog home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="brand-name">vlog</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Episodes</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+
+<article class="post">
+  <header class="post-head">
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Episodes</a><span aria-hidden="true">/</span><span>EP 02</span>
+      </nav>
+      <p class="kicker">EP 02 · Feb 26, 2026</p>
+      <h1>Zero-downtime deploys, explained</h1>
+      <p class="post-dek">Health checks, draining, and the two-phase switch that keeps users from ever seeing a 502.</p>
+      <div class="post-meta">
+        <span class="meta-author">
+          <span class="avatar" aria-hidden="true">A</span>
+          Atakan
+        </span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>12:08</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>3.4k views</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span class="meta-tags"><a class="tag-link" href="index.html?tag=deploys"><span class="tag">deploys</span></a><a class="tag-link" href="index.html?tag=reliability"><span class="tag">reliability</span></a></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap narrow">
+    <figure class="player-figure">
+      <div class="player player-placeholder" data-player>
+        <img src="assets/thumb-ep-02.jpg" alt="Episode 02 thumbnail: Zero-downtime deploys, explained" width="1280" height="720">
+        <div class="player-overlay">
+          <span class="pill-soon">Full video coming soon</span>
+          <p>This episode is written up in full below. The video is still being cut.</p>
+        </div>
+      </div>
+      <figcaption class="player-caption">EP 02 — Zero-downtime deploys, explained <span>(12:08)</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap narrow post-layout">
+    <div class="post-body">
+      <p>Zero-downtime is not a feature you turn on. It's a property of how you replace one running process with another, and it falls apart the moment anyone forgets one of its four preconditions.</p>
+      <h2>The four preconditions</h2>
+      <ul><li>The new instance is healthy before it receives traffic.</li><li>The old instance finishes in-flight requests before it dies.</li><li>Only one of the two is taking new traffic at any moment.</li><li>Clients retry idempotent requests, because the edge will still drop some.</li></ul>
+      <p>In the video I wire these up with a plain load balancer and a health endpoint, then break each one on purpose to show what the failure looks like from the user's side.</p>
+      <pre class="code"><code data-lang="js">app.get('/healthz', (req, res) =&gt; {
+  res.json({ ok: db.ping() &lt; 50, uptime: process.uptime() });
+});</code></pre>
+      <aside class="note"><strong>Try it</strong><p>Kill the old instance with SIGKILL instead of SIGTERM mid-request and watch the 502s appear in the access log.</p></aside>
+      <p>The two-phase switch is the whole trick: add the new instance to the pool, wait for one health check, then remove the old one. Everything else is timing.</p>
+    </div>
+
+    <aside class="post-aside" aria-label="Episode details">
+      <dl class="facts">
+        <div><dt>Episode</dt><dd>02 of 8</dd></div>
+        <div><dt>Published</dt><dd><time datetime="2026-02-26T00:00:00.000Z">Feb 26, 2026</time></dd></div>
+        <div><dt>Runtime</dt><dd>12:08</dd></div>
+        <div><dt>Views</dt><dd>3.4k</dd></div>
+        <div><dt>Tags</dt><dd><span class="tag">deploys</span><span class="tag">reliability</span></dd></div>
+      </dl>
+      
+    </aside>
+  </div>
+
+  <nav class="post-pager" aria-label="Episode navigation">
+    <div class="wrap narrow pager-row">
+      <a class="pager-link prev" href="hello-deploy-lane.html"><span class="pager-label">← Previous episode</span><span class="pager-title">EP 01 · Hello, deploy lane</span></a>
+      <a class="pager-link next" href="reading-logs-without-crying.html"><span class="pager-label">Next episode →</span><span class="pager-title">EP 03 · Reading logs without crying</span></a>
+    </div>
+  </nav>
+</article>
+
+<section class="section related" aria-labelledby="related-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 id="related-title">More episodes</h2>
+        <p class="section-sub">Related by tag</p>
+      </div>
+      <a class="link-arrow" href="index.html#episodes">All episodes <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="episode-grid related-grid">
+      <article class="episode-card" data-tags="intro,deploys">
+    <a class="card-thumb" href="hello-deploy-lane.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-01.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">00:24</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 01</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2026-03-12T00:00:00.000Z">Mar 12, 2026</time>
+      </div>
+      <h3 class="card-title"><a href="hello-deploy-lane.html">Hello, deploy lane</a></h3>
+      <p class="card-dek">Why this vlog exists, what a deploy lane is, and the one habit that made shipping less scary.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=intro"><span class="tag">intro</span></a><a class="tag-link" href="index.html?tag=deploys"><span class="tag">deploys</span></a></div>
+        <a class="card-more" href="hello-deploy-lane.html" aria-label="Watch Hello, deploy lane">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+      <article class="episode-card" data-tags="incident,reliability">
+    <a class="card-thumb" href="the-3am-pager-story.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-05.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">07:55</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 05</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2026-01-15T00:00:00.000Z">Jan 15, 2026</time>
+      </div>
+      <h3 class="card-title"><a href="the-3am-pager-story.html">The 3am pager story</a></h3>
+      <p class="card-dek">A retry storm, a missing timeout, and the incident review that changed how we ship.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=incident"><span class="tag">incident</span></a><a class="tag-link" href="index.html?tag=reliability"><span class="tag">reliability</span></a></div>
+        <a class="card-more" href="the-3am-pager-story.html" aria-label="Watch The 3am pager story">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span>vlog — Video notes from the deploy lane</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/atakang7">GitHub</a>
+        <a href="feed.xml">RSS</a>
+      </div>
+      <div class="footer-copy">© 2026 Atakan. Built as a static site.</div>
+    </div>
+  </footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

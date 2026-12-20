@@ -1,0 +1,12 @@
+{
+  "name": "vlog",
+  "private": true,
+  "version": "1.0.0",
+  "description": "vlog — a static video blog: header, embedded player, episode list, post details.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js && node server.js",
+    "serve": "node server.js"
+  }
+}

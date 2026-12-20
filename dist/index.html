@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>vlog — Video notes from the deploy lane</title>
+  <meta name="description" content="A video blog about shipping software: deploys, logs, buildpacks, and the quiet craft of keeping things running.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:site_name" content="vlog">
+  <meta property="og:title" content="vlog — Video notes from the deploy lane">
+  <meta property="og:description" content="A video blog about shipping software: deploys, logs, buildpacks, and the quiet craft of keeping things running.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/poster.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="vlog" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  
+  
+</head>
+<body class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="vlog home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="brand-name">vlog</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html" class="is-active" aria-current="page">Episodes</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Latest episode · EP 01</p>
+        <h1 id="hero-title">Hello, deploy lane</h1>
+        <p class="hero-dek">Why this vlog exists, what a deploy lane is, and the one habit that made shipping less scary.</p>
+        <div class="hero-meta">
+          <span>Mar 12, 2026</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>00:24</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>1.3k views</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="hello-deploy-lane.html">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+            Watch episode
+          </a>
+          <a class="btn btn-ghost" href="index.html#episodes">All episodes</a>
+        </div>
+      </div>
+      <a class="hero-media" href="hello-deploy-lane.html" aria-label="Watch Hello, deploy lane">
+        <img src="assets/thumb-ep-01.jpg" alt="Episode 01 thumbnail: Hello, deploy lane" width="480" height="270" decoding="async">
+        <span class="dur">00:24</span>
+        <span class="play-hint big" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+<section class="section" id="episodes" aria-labelledby="episodes-title">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 id="episodes-title">All episodes</h2>
+        <p class="section-sub">8 episodes · newest first</p>
+      </div>
+      <div class="filter" role="group" aria-label="Filter episodes by tag">
+        <button type="button" class="chip is-active" data-tag="">All</button>
+        <button type="button" class="chip" data-tag="architecture">architecture</button>
+        <button type="button" class="chip" data-tag="build">build</button>
+        <button type="button" class="chip" data-tag="caching">caching</button>
+        <button type="button" class="chip" data-tag="deploys">deploys</button>
+        <button type="button" class="chip" data-tag="edge">edge</button>
+        <button type="button" class="chip" data-tag="incident">incident</button>
+        <button type="button" class="chip" data-tag="intro">intro</button>
+        <button type="button" class="chip" data-tag="logs">logs</button>
+        <button type="button" class="chip" data-tag="observability">observability</button>
+        <button type="button" class="chip" data-tag="platform">platform</button>
+        <button type="button" class="chip" data-tag="process">process</button>
+        <button type="button" class="chip" data-tag="reliability">reliability</button>
+        <button type="button" class="chip" data-tag="shipping">shipping</button>
+        <button type="button" class="chip" data-tag="static">static</button>
+      </div>
+    </div>
+    <div class="episode-grid" id="episode-grid">
+<article class="episode-card" data-tags="deploys,reliability">
+    <a class="card-thumb" href="zero-downtime-deploys-explained.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-02.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">12:08</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 02</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2026-02-26T00:00:00.000Z">Feb 26, 2026</time>
+      </div>
+      <h3 class="card-title"><a href="zero-downtime-deploys-explained.html">Zero-downtime deploys, explained</a></h3>
+      <p class="card-dek">Health checks, draining, and the two-phase switch that keeps users from ever seeing a 502.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=deploys"><span class="tag">deploys</span></a><a class="tag-link" href="index.html?tag=reliability"><span class="tag">reliability</span></a></div>
+        <a class="card-more" href="zero-downtime-deploys-explained.html" aria-label="Watch Zero-downtime deploys, explained">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+<article class="episode-card" data-tags="observability,logs">
+    <a class="card-thumb" href="reading-logs-without-crying.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-03.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">09:41</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 03</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2026-02-12T00:00:00.000Z">Feb 12, 2026</time>
+      </div>
+      <h3 class="card-title"><a href="reading-logs-without-crying.html">Reading logs without crying</a></h3>
+      <p class="card-dek">Structured logs, request IDs, and a 90-second routine for finding the one line that matters.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=observability"><span class="tag">observability</span></a><a class="tag-link" href="index.html?tag=logs"><span class="tag">logs</span></a></div>
+        <a class="card-more" href="reading-logs-without-crying.html" aria-label="Watch Reading logs without crying">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+<article class="episode-card" data-tags="build,platform">
+    <a class="card-thumb" href="what-a-buildpack-actually-does.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-04.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">15:23</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 04</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2026-01-29T00:00:00.000Z">Jan 29, 2026</time>
+      </div>
+      <h3 class="card-title"><a href="what-a-buildpack-actually-does.html">What a buildpack actually does</a></h3>
+      <p class="card-dek">Detect, compile, release — the three verbs behind every 'just push to deploy' platform.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=build"><span class="tag">build</span></a><a class="tag-link" href="index.html?tag=platform"><span class="tag">platform</span></a></div>
+        <a class="card-more" href="what-a-buildpack-actually-does.html" aria-label="Watch What a buildpack actually does">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+<article class="episode-card" data-tags="incident,reliability">
+    <a class="card-thumb" href="the-3am-pager-story.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-05.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">07:55</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 05</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2026-01-15T00:00:00.000Z">Jan 15, 2026</time>
+      </div>
+      <h3 class="card-title"><a href="the-3am-pager-story.html">The 3am pager story</a></h3>
+      <p class="card-dek">A retry storm, a missing timeout, and the incident review that changed how we ship.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=incident"><span class="tag">incident</span></a><a class="tag-link" href="index.html?tag=reliability"><span class="tag">reliability</span></a></div>
+        <a class="card-more" href="the-3am-pager-story.html" aria-label="Watch The 3am pager story">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+<article class="episode-card" data-tags="static,caching">
+    <a class="card-thumb" href="static-sites-dynamic-problems.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-06.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">11:17</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 06</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2025-12-18T00:00:00.000Z">Dec 18, 2025</time>
+      </div>
+      <h3 class="card-title"><a href="static-sites-dynamic-problems.html">Static sites, dynamic problems</a></h3>
+      <p class="card-dek">Cache headers, content hashing, and why your 'static' site still needs a deploy strategy.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=static"><span class="tag">static</span></a><a class="tag-link" href="index.html?tag=caching"><span class="tag">caching</span></a></div>
+        <a class="card-more" href="static-sites-dynamic-problems.html" aria-label="Watch Static sites, dynamic problems">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+<article class="episode-card" data-tags="edge,architecture">
+    <a class="card-thumb" href="edge-functions-in-plain-english.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-07.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">13:02</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 07</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2025-12-04T00:00:00.000Z">Dec 4, 2025</time>
+      </div>
+      <h3 class="card-title"><a href="edge-functions-in-plain-english.html">Edge functions in plain English</a></h3>
+      <p class="card-dek">What runs where, what's shared, and when the edge is the wrong place for your code.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=edge"><span class="tag">edge</span></a><a class="tag-link" href="index.html?tag=architecture"><span class="tag">architecture</span></a></div>
+        <a class="card-more" href="edge-functions-in-plain-english.html" aria-label="Watch Edge functions in plain English">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+<article class="episode-card" data-tags="process,shipping">
+    <a class="card-thumb" href="one-year-of-shipping-weekly.html" tabindex="-1" aria-hidden="true">
+      <img src="assets/thumb-ep-08.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+      <span class="dur">18:36</span>
+      <span class="play-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span>
+    </a>
+    <div class="card-body">
+      <div class="eyebrow">
+        <span class="ep-no">EP 08</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <time datetime="2025-11-20T00:00:00.000Z">Nov 20, 2025</time>
+      </div>
+      <h3 class="card-title"><a href="one-year-of-shipping-weekly.html">One year of shipping weekly</a></h3>
+      <p class="card-dek">What eight releases a quarter taught me about scope, reviews, and saying no.</p>
+      <div class="card-foot">
+        <div class="card-tags"><a class="tag-link" href="index.html?tag=process"><span class="tag">process</span></a><a class="tag-link" href="index.html?tag=shipping"><span class="tag">shipping</span></a></div>
+        <a class="card-more" href="one-year-of-shipping-weekly.html" aria-label="Watch One year of shipping weekly">Watch <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+    </div>
+    <p class="empty-state" id="empty-state" hidden>No episodes with that tag yet.</p>
+  </div>
+</section>
+
+<section class="section section-alt" aria-labelledby="about-strip-title">
+  <div class="wrap strip">
+    <div class="strip-copy">
+      <h2 id="about-strip-title">What is this?</h2>
+      <p>Short video notes about the deploy lane — the build, the switch, the logs, the rollback. Watch an episode, skim the written summary, move on.</p>
+      <a class="link-arrow" href="about.html">More about vlog <span aria-hidden="true">→</span></a>
+    </div>
+    <dl class="strip-facts">
+      <div><dt>Episodes</dt><dd>8</dd></div>
+      <div><dt>Cadence</dt><dd>Every two weeks</dd></div>
+      <div><dt>Typical length</dt><dd>8–18 minutes</dd></div>
+      <div><dt>Written by</dt><dd>Atakan</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span>vlog — Video notes from the deploy lane</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/atakang7">GitHub</a>
+        <a href="feed.xml">RSS</a>
+      </div>
+      <div class="footer-copy">© 2026 Atakan. Built as a static site.</div>
+    </div>
+  </footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

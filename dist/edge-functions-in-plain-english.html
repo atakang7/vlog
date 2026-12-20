@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EP 07 — Edge functions in plain English · vlog</title>
+  <meta name="description" content="What runs where, what's shared, and when the edge is the wrong place for your code.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:site_name" content="vlog">
+  <meta property="og:title" content="EP 07 — Edge functions in plain English · vlog">
+  <meta property="og:description" content="What runs where, what's shared, and when the edge is the wrong place for your code.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/thumb-ep-07.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="vlog" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="canonical" href="edge-functions-in-plain-english.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Edge functions in plain English","description":"What runs where, what's shared, and when the edge is the wrong place for your code.","thumbnailUrl":["assets/thumb-ep-07.jpg"],"uploadDate":"2025-12-04T00:00:00.000Z","duration":"PT13M02S"}</script>
+</head>
+<body class="page-episode">
+<a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="vlog home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="brand-name">vlog</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Episodes</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+
+<article class="post">
+  <header class="post-head">
+    <div class="wrap narrow">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Episodes</a><span aria-hidden="true">/</span><span>EP 07</span>
+      </nav>
+      <p class="kicker">EP 07 · Dec 4, 2025</p>
+      <h1>Edge functions in plain English</h1>
+      <p class="post-dek">What runs where, what's shared, and when the edge is the wrong place for your code.</p>
+      <div class="post-meta">
+        <span class="meta-author">
+          <span class="avatar" aria-hidden="true">A</span>
+          Atakan
+        </span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>13:02</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>2.8k views</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span class="meta-tags"><a class="tag-link" href="index.html?tag=edge"><span class="tag">edge</span></a><a class="tag-link" href="index.html?tag=architecture"><span class="tag">architecture</span></a></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap narrow">
+    <figure class="player-figure">
+      <div class="player player-placeholder" data-player>
+        <img src="assets/thumb-ep-07.jpg" alt="Episode 07 thumbnail: Edge functions in plain English" width="1280" height="720">
+        <div class="player-overlay">
+          <span class="pill-soon">Full video coming soon</span>
+          <p>This episode is written up in full below. The video is still being cut.</p>
+        </div>
+      </div>
+      <figcaption class="player-caption">EP 07 — Edge functions in plain English <span>(13:02)</span></figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap narrow post-layout">
+    <div class="post-body">
+      <p>Edge functions are ordinary functions that run close to the user, with a small runtime and a very short life. That sounds simple, and it is — until you need a database connection or more than a few milliseconds of CPU.</p>
+      <h2>The rule of thumb</h2>
+      <ul><li>Good at the edge: auth checks, redirects, A/B routing, header rewriting, caching decisions.</li><li>Bad at the edge: anything that needs a long-lived connection, heavy CPU, or your main database.</li></ul>
+      <p>We build a tiny redirect service at the edge and then break it by adding a database call, to show where the runtime gives up.</p>
+      <aside class="note"><strong>Cold starts are not the problem</strong><p>The runtime is fast. The network hops between the edge and your origin are what cost you. Count them.</p></aside>
+    </div>
+
+    <aside class="post-aside" aria-label="Episode details">
+      <dl class="facts">
+        <div><dt>Episode</dt><dd>07 of 8</dd></div>
+        <div><dt>Published</dt><dd><time datetime="2025-12-04T00:00:00.000Z">Dec 4, 2025</time></dd></div>
+        <div><dt>Runtime</dt><dd>13:02</dd></div>
+        <div><dt>Views</dt><dd>2.8k</dd></div>
+        <div><dt>Tags</dt><dd><span class="tag">edge</span><span class="tag">architecture</span></dd></div>
+      </dl>
+      
+    </aside>
+  </div>
+
+  <nav class="post-pager" aria-label="Episode navigation">
+    <div class="wrap narrow pager-row">
+      <a class="pager-link prev" href="static-sites-dynamic-problems.html"><span class="pager-label">← Previous episode</span><span class="pager-title">EP 06 · Static sites, dynamic problems</span></a>
+      <a class="pager-link next" href="one-year-of-shipping-weekly.html"><span class="pager-label">Next episode →</span><span class="pager-title">EP 08 · One year of shipping weekly</span></a>
+    </div>
+  </nav>
+</article>
+
+
+</main>
+<footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span>vlog — Video notes from the deploy lane</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/atakang7">GitHub</a>
+        <a href="feed.xml">RSS</a>
+      </div>
+      <div class="footer-copy">© 2026 Atakan. Built as a static site.</div>
+    </div>
+  </footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

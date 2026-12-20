@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+Welcome to vlog — short video notes from the deploy lane.
+
+00:00:04.000 --> 00:00:09.000
+A deploy lane is the path a change takes from your laptop to production.
+
+00:00:09.000 --> 00:00:14.000
+Most teams have one. Few teams can describe it without hand-waving.
+
+00:00:14.000 --> 00:00:19.000
+Before anything else, write down the last step of your deploy.
+
+00:00:19.000 --> 00:00:24.000
+If you can't name it in one sentence, that's the first thing to fix.

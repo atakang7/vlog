@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · vlog</title>
+  <meta name="description" content="What this vlog is, who makes it, and how it gets published.">
+  <meta name="theme-color" content="#0b1220">
+  <meta property="og:site_name" content="vlog">
+  <meta property="og:title" content="About · vlog">
+  <meta property="og:description" content="What this vlog is, who makes it, and how it gets published.">
+  <meta property="og:type" content="website">
+  
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="vlog" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="canonical" href="about.html">
+  
+</head>
+<body class="page-about">
+<a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="index.html" aria-label="vlog home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="brand-name">vlog</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="index.html">Episodes</a>
+        <a href="about.html" class="is-active" aria-current="page">About</a>
+      </nav>
+    </div>
+  </header>
+<main id="main">
+
+<section class="about-hero">
+  <div class="wrap narrow">
+    <p class="kicker">About</p>
+    <h1>About</h1>
+    <p class="post-dek">What this vlog is, who makes it, and how it gets published.</p>
+  </div>
+</section>
+
+<section class="section about-body">
+  <div class="wrap narrow about-grid">
+    <div class="prose">
+      <p>vlog is a small video blog about shipping software. Each episode looks at one part of the deploy lane — the build, the switch, the logs, the rollback — and shows it working instead of describing it from a slide.</p>
+      <p>Episodes are short on purpose. Most are under fifteen minutes and every one has a written summary on its page, so you can skim the post and still get the point.</p>
+      <p>The site is a static build: plain HTML and CSS, a few lines of JavaScript for the player, and a Node script that turns the episode list into pages. There is no framework and nothing to install to read it.</p>
+      <h2>How to follow</h2>
+      <p>New episodes land every other week. The <a href="feed.xml">RSS feed</a> is the simplest way to keep up; there is no newsletter and no tracking on this site.</p>
+      <h2>Say hello</h2>
+      <p>Corrections, questions, or a deploy story of your own: <a href="mailto:hello@vlog.example">hello@vlog.example</a>.</p>
+    </div>
+    <aside class="about-facts">
+      <dl class="facts">
+        <div><dt>Episodes</dt><dd>8</dd></div>
+        <div><dt>Cadence</dt><dd>Every two weeks</dd></div>
+        <div><dt>Typical length</dt><dd>8–18 minutes</dd></div>
+        <div><dt>Written by</dt><dd>Atakan</dd></div>
+      </dl>
+      <a class="btn btn-primary btn-small" href="index.html#episodes">Browse episodes</a>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap narrow cta-strip">
+    <div>
+      <h2>Start with episode one</h2>
+      <p>“Hello, deploy lane” is the short intro — twenty-four seconds and a written summary.</p>
+    </div>
+    <a class="btn btn-primary" href="hello-deploy-lane.html">Watch EP 01</a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-brand">
+        <span class="brand-mark small" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5v13l11-6.5z" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span>vlog — Video notes from the deploy lane</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/atakang7">GitHub</a>
+        <a href="feed.xml">RSS</a>
+      </div>
+      <div class="footer-copy">© 2026 Atakan. Built as a static site.</div>
+    </div>
+  </footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
